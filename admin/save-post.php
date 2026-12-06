@@ -1,4 +1,5 @@
 <?php
+include_once("./includes/restriction.php");
 include "includes/config.php";
 
 //1st restriction or condition before it is going to be uploaded on database

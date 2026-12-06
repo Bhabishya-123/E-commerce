@@ -1,4 +1,5 @@
 <?php
+include_once("./includes/restriction.php");
 include "includes/config.php";
 
 if(empty($_FILES['logo']['name'])){
